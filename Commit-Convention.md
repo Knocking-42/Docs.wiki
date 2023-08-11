@@ -1,0 +1,1 @@
+- [conventionalcommits](https://www.conventionalcommits.org/ko/v1.0.0/) 참고
