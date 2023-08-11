@@ -1,4 +1,4 @@
-# Team Knocking
+![header](https://capsule-render.vercel.app/api?type=waving&height=200&text=Team%20Knocking&fontAlignY=40&color=gradient&customColorList=30)
 
 ## 팀 규칙
 
