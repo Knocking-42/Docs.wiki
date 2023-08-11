@@ -1,4 +1,4 @@
-Welcome to the Docs wiki!
+# Team Knocking
 
 ## 팀 규칙
 
@@ -6,4 +6,3 @@ Welcome to the Docs wiki!
 - 참으면 병난다 할 말이 있다면 무조건 하자
 - 내가 지금 뭐하고 있는지 티를 내자(자랑하면 더 좋다)
 - 제발 잠수만 타지말자(잠수병 걸린다)
-- 오예스 나도 이제 오너다
