@@ -1,6 +1,6 @@
 ## 홈
 
-[홈](https://github.com/Knocking-42/Docs/
+[홈](https://github.com/Knocking-42/Docs/)
 
 ## 회의록
 
