@@ -1,0 +1,2 @@
+- [nextjs에서 dynamic import로 quill editor 사용하기](https://velog.io/@pds0309/nextjs%EC%97%90%EC%84%9C-dynamic-import%EB%A1%9C-quill-editor-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [Next.js 프로젝트에 React-Quill(텍스트 에디터) 적용하기](https://velog.io/@khy226/Next.js-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-React-Quill%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%97%90%EB%94%94%ED%84%B0-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
